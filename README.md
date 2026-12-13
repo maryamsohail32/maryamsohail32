@@ -54,8 +54,8 @@ Every result in this profile carries an **evidence tag**, and every project says
 | **[SkyGuard PK](https://github.com/maryamsohail32/skyguard-pk)** | Bilingual flood and heatwave risk tool using NASA POWER satellite data and a Random Forest classifier (IBM AI Builders Challenge) | Published tool with demo | Not benchmarked | Operational early-warning use |
 | **[Samajh AI](https://github.com/maryamsohail32/samajh-ai)** | Bilingual AI-literacy tutor for underserved Pakistani students. React + Vite + Tailwind on Vercel with serverless API routes. [Live app](https://samajh-ai-two.vercel.app) | Deployed prototype | Not benchmarked | Learning-outcome impact |
 | **[Shikayat Saathi](https://github.com/maryamsohail32/shikayat-saathi)** | LangGraph multi-agent complaint system: Urdu voice or text in, English/Urdu complaint letters and tickets out. Ashri Tech final project | 60/60 tests; 8-person voice test, all 8 tickets correct | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Official filing or government integration |
-| **[ATLAS (ATLAS-ML)](https://github.com/maryamsohail32/atlas-ml-cca)** | NASA Space Apps 2026, Challenge #09 Karachi, Binary Knights team. Her part: data pipeline, EDA, tests, repo and web app. [Live demo](https://atlas-ml-cca.netlify.app) | **Runners Up**, NASA Space Apps 2026 Karachi | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Beyond Runners Up in Challenge #09 Karachi |
-| **[Pakistan AQI Predictor](https://github.com/maryamsohail32/pakistan-aqi-predictor)** | ANN course paper, unpublished, 4 authors. Labelled course paper, unpublished | Her ANN model: MAE **30.3**, R² **0.79** | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Published or peer-reviewed work |
+| **[ATLAS (ATLAS-ML)](https://github.com/maryamsohail32/atlas-ml-cca)** | NASA Space Apps 2026, Challenge #09 Karachi, Binary Knights team. My part: data pipeline, EDA, tests, repo and web app. [Live demo](https://atlas-ml-cca.netlify.app) | **Runners Up**, NASA Space Apps 2026 Karachi | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Beyond Runners Up in Challenge #09 Karachi |
+| **[Pakistan AQI Predictor](https://github.com/maryamsohail32/pakistan-aqi-predictor)** | ANN course paper, unpublished, 4 authors. Labelled course paper, unpublished | My ANN model: MAE **30.3**, R² **0.79** | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Published or peer-reviewed work |
 
 <sub>Also built: [Al-Bayan](https://github.com/maryamsohail32/AlBayan) (bilingual Quranic study app, React/Flask), a [DistilBERT sentiment analyzer](https://github.com/maryamsohail32/sentiment-analyzer) (~91% on SST-2), and an interactive [Pakistan socioeconomic dashboard](https://github.com/maryamsohail32/pakistan-socioeconmic-dashboard) in Streamlit.</sub>
 
@@ -69,7 +69,7 @@ Which model "wins" depends on whether you rank by accuracy or by the recall of t
 
 **[Pakistan AQI Predictor](https://github.com/maryamsohail32/pakistan-aqi-predictor)** · ANN course paper, unpublished · 4 authors
 
-Her part: the ANN model and the Abstract/Methodology. Her ANN model reached MAE **30.3**, R² **0.79**. Labelled course paper, unpublished — not peer-reviewed.
+My part: the ANN model and the Abstract/Methodology. My ANN model reached MAE **30.3**, R² **0.79**. Labelled course paper, unpublished — not peer-reviewed.
 
 **RaahIQ** · Karachi public transit dataset · [Zenodo DOI 10.5281/zenodo.23638165](https://doi.org/10.5281/zenodo.23638165)
 
