@@ -25,7 +25,7 @@ I build ML systems, then I try to break my own claims before anyone else does.
 
 I'm a 3rd-year **BS Artificial Intelligence** student at **Dawood University of Engineering & Technology (DUET), Karachi**, and a **former Machine Learning intern at FlyRank AI**. My work is applied ML for problems I can see around me: load-shedding, informal recycling, flood and heat risk, and AI literacy for students who don't get much of it.
 
-What I care about most is the gap between *"the number looks good"* and *"the number means something."* One of my papers is literally about that.
+What I care about most is the gap between *"the number looks good"* and *"the number means something."* One of my papers is literally about that.  Recent proof: completed all Steps 00 to 21 of Pakistan's First FDE Hackathon (Stockroom Inventory MCP server, submitted 13 Dec 2026), NASA Space Apps 2026 Runners Up in Karachi, and an SSRN preprint on why model rankings flip.
 
 ---
 
