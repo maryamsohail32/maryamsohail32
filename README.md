@@ -46,12 +46,16 @@ Every result in this profile carries an **evidence tag**, and every project says
 
 | Project | What it is | Result | Evidence | Not claimed |
 |---|---|---|---|---|
+| **Stockroom Inventory (FDE Hackathon capstone)** | Multi-tenant inventory MCP server, all Steps 00 to 21 of Pakistan's First FDE Hackathon, submitted 13 Dec 2026. TypeScript, Cloudflare Workers, Better Auth, D1, Neon Postgres, pgvector, row-level security | Live-tested in Claude and ChatGPT; 22 step tags; 4 of 5 early users understood the value immediately | Observed | Production customers, live payments |
 | **[Chest X-Ray CNN comparison](https://github.com/maryamsohail32/ChestXRay-CNN-Temporal-Analysis)** | Three CNNs compared on the real RSNA Pneumonia Detection dataset (26,684 X-rays) | MobileNetV2: AUC **0.838**, pneumonia recall **0.85**, accuracy 0.70. The Deep CNN scored higher accuracy (0.791) but caught only **0.39** of pneumonia cases | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Clinical usefulness |
-| **[FlyRank content opportunity scoring](https://maryamsohail32.github.io/flyrank-ml-internship/)** | Internship capstone: end-to-end ML pipeline for ranking content refresh opportunities, deployed as a research write-up ([repo](https://github.com/maryamsohail32/flyrank-ml-internship)) | Random Forest Precision@50 = **0.76**, reversing an earlier Logistic Regression lead. Both models **underperformed the base rate** on the May holdout | ![Directional](https://img.shields.io/badge/DIRECTIONAL-E8A33D?style=flat-square) | Production-ready ranking, stability over time |
+| **[FlyRank content opportunity scoring](https://maryamsohail32.github.io/flyrank-ml-internship/)** | Internship capstone: end-to-end ML pipeline for ranking content refresh opportunities, deployed as a research write-up ([repo](https://github.com/maryamsohail32/flyrank-ml-internship)) | After a self-audit fixed a label artifact, Logistic Regression Precision@50 = **0.68** led Random Forest (**0.62**, corrected down from an inflated 0.76). Both models **underperformed the base rate** on the May holdout | ![Directional](https://img.shields.io/badge/DIRECTIONAL-E8A33D?style=flat-square) | Production-ready ranking, stability over time |
 | **[KarachiWatts](https://github.com/maryamsohail32/KarachiWatts)** | Random Forest load-shedding predictor across 15 Karachi neighborhoods, with a bilingual Groq-powered chatbot on Streamlit | R² **0.991**, MAE **0.26 h** on 16,440 records | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) on **synthetic data** | Real-world forecast accuracy |
 | **[Drift Watch](https://github.com/maryamsohail32/drift-watch)** | Autonomous MLOps sentinel that detects silent ML pipeline failures and generates remediation patches. Built solo for the IBM TechXchange Dev Day Hackathon | Working submission with demo video | Not benchmarked | Detection rates on real production pipelines |
 | **[SkyGuard PK](https://github.com/maryamsohail32/skyguard-pk)** | Bilingual flood and heatwave risk tool using NASA POWER satellite data and a Random Forest classifier (IBM AI Builders Challenge) | Published tool with demo | Not benchmarked | Operational early-warning use |
 | **[Samajh AI](https://github.com/maryamsohail32/samajh-ai)** | Bilingual AI-literacy tutor for underserved Pakistani students. React + Vite + Tailwind on Vercel with serverless API routes | Deployed prototype | Not benchmarked | Learning-outcome impact |
+| **Shikayat Saathi** | LangGraph multi-agent complaint system: Urdu voice or text in, English/Urdu complaint letters and tickets out. Ashri Tech final project | 60/60 tests; 8-person voice test, all 8 tickets correct | Observed | Official filing or government integration |
+| **ATLAS (ATLAS-ML)** | NASA Space Apps 2026, Challenge #09 Karachi, Binary Knights team. Her part: data pipeline, EDA, tests, repo and web app | **Runners Up**, NASA Space Apps 2026 Karachi | Observed | Beyond Runners Up in Challenge #09 Karachi |
+| **Pakistan AQI Predictor** | ANN course paper, unpublished, 4 authors. Labelled course paper, unpublished | Her ANN model: MAE **30.3**, R² **0.79** | Observed | Published or peer-reviewed work |
 
 <sub>Also built: [Al-Bayan](https://github.com/maryamsohail32/AlBayan) (bilingual Quranic study app, React/Flask), a [DistilBERT sentiment analyzer](https://github.com/maryamsohail32/sentiment-analyzer) (~91% on SST-2), and an interactive [Pakistan socioeconomic dashboard](https://github.com/maryamsohail32/pakistan-socioeconomic-dashboard) in Streamlit.</sub>
 
@@ -69,12 +73,20 @@ Which model "wins" depends on whether you rank by accuracy or by the recall of t
 <br/>
 
 - **Synthetic data, impossible metric.** My first chest X-ray model reported AUC = 1.0 on synthetic data. I noticed the result was internally inconsistent, retrained on the real RSNA dataset, and the honest numbers are above.
-- **A label flaw in my FlyRank pipeline.** I caught it mid-session, corrected it, and re-ran the evaluation.
-- **A model ranking that flipped.** Logistic Regression led early; Random Forest won once evaluation was done properly. I reported the reversal instead of hiding it.
+- **A label flaw in my FlyRank pipeline.** I caught it in a self-audit, fixed the label artifact, and re-ran the evaluation.
+- **An inflated model ranking, corrected.** Random Forest Precision@50 was corrected down from an inflated 0.76 to 0.62; Logistic Regression (0.68) led after the fix. I reported the correction instead of hiding it.
 
 Finding your own mistakes is the skill. Publishing them is the habit.
 
 </details>
+
+---
+
+## 🧑‍💼 Roles
+
+- **FlyRank AI** — ML Intern, Jun to Sep 2026, plus the General AI Fluency track
+- **AICP-DUET** — Human Resource Coordinator, 2026-27, 17-member core team
+- **RaahIQ** — open transport dataset contributor (feedback and verification, not co-author; 70 Karachi routes, 677 stops, Zenodo)
 
 ---
 
@@ -84,6 +96,10 @@ Only things I have actually shipped with.
 
 <p>
 <img src="https://img.shields.io/badge/Python-1B3A5C?style=flat-square&logo=python&logoColor=E8A33D" alt="Python"/>
+<img src="https://img.shields.io/badge/TypeScript-1B3A5C?style=flat-square&logo=typescript&logoColor=E8A33D" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Cloudflare%20Workers-1B3A5C?style=flat-square&logo=cloudflare&logoColor=E8A33D" alt="Cloudflare Workers"/>
+<img src="https://img.shields.io/badge/LangGraph-1B3A5C?style=flat-square&logo=langgraph&logoColor=E8A33D" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/DuckDB-1B3A5C?style=flat-square&logo=duckdb&logoColor=E8A33D" alt="DuckDB"/>
 <img src="https://img.shields.io/badge/scikit--learn-1B3A5C?style=flat-square&logo=scikitlearn&logoColor=E8A33D" alt="scikit-learn"/>
 <img src="https://img.shields.io/badge/TensorFlow-1B3A5C?style=flat-square&logo=tensorflow&logoColor=E8A33D" alt="TensorFlow"/>
 <img src="https://img.shields.io/badge/Keras-1B3A5C?style=flat-square&logo=keras&logoColor=E8A33D" alt="Keras"/>
@@ -102,24 +118,34 @@ Only things I have actually shipped with.
 <img src="https://img.shields.io/badge/pytest-1B3A5C?style=flat-square&logo=pytest&logoColor=E8A33D" alt="pytest"/>
 </p>
 
-**LLM work:** Groq (LLaMA 3.3 70B) for chat and tutoring apps, Claude API and MCP through Anthropic Academy coursework, LangChain in competition (PROCOM'26).
+**LLM work:** Model Context Protocol servers in TypeScript on Cloudflare Workers (FDE Hackathon capstone), LangGraph agents (Shikayat Saathi), Groq (LLM and Whisper), Claude API, RAG.
 
 ---
 
 ## 🏅 Recognition
 
-- **Top 5 scorer**, Skkillo × Sync Backend & AI Engineering Intern Challenge
+- **Top scorer**, Skkillo × Sync Backend & AI Engineering Intern Challenge — interview stage, PKR 10,000 prize
+- **NASA Space Apps 2026 Runners Up**, Karachi (ATLAS, Binary Knights, Challenge #09)
+- **DUET position holder**, 1st and 2nd year, merit scholarship
+- **FlyRank Bosnia Challenge** cleared (11 assignments plus capstone)
+- **Python for AI**, Ashri Tech (NASTP), completed 2 Dec 2026
 - **FlyRank Machine Learning track** completed through a deployed capstone (certificate issued Sep 2026)
+- Competitor, **LangChain Mysteries @ PROCOM'26** (FAST NUCES)
+
+## 📜 Certificates
+
 - **~20 Anthropic Academy certificates**, including Building with the Claude API, Model Context Protocol (intro and advanced), Agent Skills, and Subagents
 - **IBM** Introduction to Artificial Intelligence (98%)
-- Competitor, **LangChain Mysteries @ PROCOM'26** (FAST NUCES)
+- **Deloitte** Data Analytics Job Simulation
+- **Microsoft 365 Copilot Masterclass**
+- **Generative AI Tools and Frameworks** session (AIS, DUET)
 
 ---
 
 ## 🌱 Right now
 
 - Looking for my next **ML / AI internship**
-- Entering the **Nebius × NVIDIA Global AI Hackathon**
+- Just completed Pakistan's First FDE Hackathon: all Steps 00 to 21, Stockroom Inventory MCP server submitted 13 Dec 2026
 - Preparing **Kabaad AI**, a marketplace connecting scrap sellers with verified buyers in Karachi, for the Wafi Tameer Awards RoadShow
 
 ---
