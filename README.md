@@ -112,12 +112,7 @@ Only things I have actually shipped with.
 <img src="https://img.shields.io/badge/pandas-1B3A5C?style=flat-square&logo=pandas&logoColor=E8A33D" alt="pandas"/>
 <img src="https://img.shields.io/badge/NumPy-1B3A5C?style=flat-square&logo=numpy&logoColor=E8A33D" alt="NumPy"/>
 <img src="https://img.shields.io/badge/Streamlit-1B3A5C?style=flat-square&logo=streamlit&logoColor=E8A33D" alt="Streamlit"/>
-<img src="https://img.shields.io/badge/Flask-1B3A5C?style=flat-square&logo=flask&logoColor=E8A33D" alt="Flask"/>
 <img src="https://img.shields.io/badge/React-1B3A5C?style=flat-square&logo=react&logoColor=E8A33D" alt="React"/>
-<img src="https://img.shields.io/badge/Vite-1B3A5C?style=flat-square&logo=vite&logoColor=E8A33D" alt="Vite"/>
-<img src="https://img.shields.io/badge/Tailwind-1B3A5C?style=flat-square&logo=tailwindcss&logoColor=E8A33D" alt="Tailwind"/>
-<img src="https://img.shields.io/badge/Supabase-1B3A5C?style=flat-square&logo=supabase&logoColor=E8A33D" alt="Supabase"/>
-<img src="https://img.shields.io/badge/Vercel-1B3A5C?style=flat-square&logo=vercel&logoColor=E8A33D" alt="Vercel"/>
 <img src="https://img.shields.io/badge/SQL-1B3A5C?style=flat-square&logo=sqlite&logoColor=E8A33D" alt="SQL"/>
 <img src="https://img.shields.io/badge/Git-1B3A5C?style=flat-square&logo=git&logoColor=E8A33D" alt="Git"/>
 <img src="https://img.shields.io/badge/pytest-1B3A5C?style=flat-square&logo=pytest&logoColor=E8A33D" alt="pytest"/>
