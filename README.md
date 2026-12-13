@@ -67,9 +67,9 @@ Every result in this profile carries an **evidence tag**, and every project says
 
 Which model "wins" depends on whether you rank by accuracy or by the recall of the class that matters. In pneumonia screening, those two rankings point in opposite directions.
 
-**[Pakistan AQI Predictor](https://github.com/maryamsohail32/pakistan-aqi-predictor)** · ANN course paper, unpublished · 4 authors
+**[Pakistan AQI Predictor](https://github.com/maryamsohail32/pakistan-aqi-predictor)** · ANN course paper, unpublished · 4 authors — my part: the ANN model and the Abstract/Methodology.
 
-My part: the ANN model and the Abstract/Methodology. My ANN model reached MAE **30.3**, R² **0.79**. Labelled course paper, unpublished — not peer-reviewed.
+
 
 **RaahIQ** · Karachi public transit dataset · [Zenodo DOI 10.5281/zenodo.23638165](https://doi.org/10.5281/zenodo.23638165)
 
@@ -94,7 +94,7 @@ Finding your own mistakes is the skill. Publishing them is the habit.
 
 - **FlyRank AI** — ML Intern, Jun to Sep 2026, plus the General AI Fluency track
 - **AICP-DUET** — Human Resource Coordinator, 2026-27, 17-member core team
-- **RaahIQ** — open transport dataset contributor (feedback and verification, not co-author; 70 Karachi routes, 677 stops, Zenodo)
+
 
 ---
 
