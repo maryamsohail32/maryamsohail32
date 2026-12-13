@@ -143,7 +143,7 @@ Only things I have actually shipped with.
 
 - Looking for my next **ML / AI internship**
 - Just completed Pakistan's First FDE Hackathon: all Steps 00 to 21, Stockroom Inventory MCP server submitted 13 Dec 2026
-- Preparing **Kabaad AI**, a marketplace connecting scrap sellers with verified buyers in Karachi, for the Wafi Tameer Awards RoadShow
+- Building Kabaad AI, a marketplace connecting scrap sellers with verified buyers in Karachi, for the Wafi Tameer Awards RoadShow
 
 ---
 
@@ -151,6 +151,6 @@ Only things I have actually shipped with.
 
 Open to **ML / AI internships**, research collaborations, and projects where the honest answer matters more than the impressive one.
 
-**[Book a look at my portfolio →](https://maryamsohailahmed.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/maryam-sohail-ahmed-685524341) · [Email](mailto:maryam786sohail@gmail.com)
+**[Portfolio →](https://maryamsohailahmed.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/maryam-sohail-ahmed-685524341) · [Email](mailto:maryam786sohail@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=1B3A5C" width="100%" alt=""/>
