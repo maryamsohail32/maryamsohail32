@@ -136,9 +136,6 @@ Only things I have actually shipped with.
 
 - **~20 Anthropic Academy certificates**, including Building with the Claude API, Model Context Protocol (intro and advanced), Agent Skills, and Subagents
 - **IBM** Introduction to Artificial Intelligence (98%)
-- **Deloitte** Data Analytics Job Simulation
-- **Microsoft 365 Copilot Masterclass**
-- **Generative AI Tools and Frameworks** session (AIS, DUET)
 
 ---
 
