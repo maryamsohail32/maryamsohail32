@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/maryamsohail32/maryamsohail32/main/assets/banner.svg" alt="Maryam Sohail Ahmed - Machine Learning, Karachi" width="100%"/>
+<img src="https://raw.githubusercontent.com/maryamsohail32/maryamsohail32/main/banner.jpg" alt="Maryam Sohail Ahmed - Machine Learning, Karachi" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=E8A33D&center=true&vCenter=true&width=680&height=40&lines=Former+ML+Intern+%40+FlyRank+AI;BS+Artificial+Intelligence+%C2%B7+DUET+Karachi;Open+to+ML+%2F+AI+internships" alt="Typing intro"/>
 
