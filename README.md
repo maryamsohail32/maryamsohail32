@@ -19,7 +19,7 @@
 
 </div>
 
-### 👋 Hi, I'm Maryam
+<p align="center"><img src="https://img.shields.io/badge/MSA-Maryam%20Sohail%20Ahmed-1B3A5C?style=for-the-badge&labelColor=E8A33D" alt="MSA Maryam Sohail Ahmed"/> <img src="https://img.shields.io/badge/Karachi%20night%20desk-navy%20%26%20gold-081426?style=for-the-badge&labelColor=1B3A5C" alt="Karachi night desk navy and gold"/></p>
 
 I build ML systems, then I try to break my own claims before anyone else does.
 
