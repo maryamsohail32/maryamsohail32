@@ -6,9 +6,9 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/maryamsohail32/maryamsohail32/main/assets/banner.svg" alt="Maryam Sohail Ahmed - Machine Learning, Karachi" width="100%"/>
+<img src="https://raw.githubusercontent.com/maryamsohail32/maryamsohail32/main/assets/banner.svg" alt="Maryam Sohail Ahmed - ML/AI Engineer, BS AI, Karachi" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=E8A33D&center=true&vCenter=true&width=680&height=40&lines=Former+ML+Intern+%40+FlyRank+AI;BS+Artificial+Intelligence+%C2%B7+DUET+Karachi;Open+to+ML+%2F+AI+internships" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=E8A33D&center=true&vCenter=true&width=680&height=40&lines=ML%2FAI+Engineer+%C2%B7+BS+AI;Former+ML+Intern+%40+FlyRank+AI;BS+Artificial+Intelligence+%C2%B7+DUET+Karachi;Open+to+ML+%2F+AI+internships" alt="Typing intro"/>
 
 <br/>
 
@@ -23,7 +23,7 @@
 
 I build ML systems, then I try to break my own claims before anyone else does.
 
-I'm a 3rd-year **BS Artificial Intelligence** student at **Dawood University of Engineering & Technology (DUET), Karachi**, and a **former Machine Learning intern at FlyRank AI**. My work is applied ML for problems I can see around me: load-shedding, informal recycling, flood and heat risk, and AI literacy for students who don't get much of it.
+I'm an **ML/AI Engineer** and 3rd-year **BS Artificial Intelligence (BS AI)** student at **Dawood University of Engineering & Technology (DUET), Karachi**, and a **former Machine Learning intern at FlyRank AI**. My work is applied ML for problems I can see around me: load-shedding, informal recycling, flood and heat risk, and AI literacy for students who don't get much of it.
 
 What I care about most is the gap between *"the number looks good"* and *"the number means something."* One of my papers is literally about that.  Recent proof: completed all Steps 00 to 21 of Pakistan's First FDE Hackathon (Stockroom Inventory MCP server, submitted 13 Dec 2026), NASA Space Apps 2026 Runners Up in Karachi, and an SSRN preprint on why model rankings flip.
 
@@ -50,7 +50,7 @@ Every result in this profile carries an **evidence tag**, and every project says
 | **[Chest X-Ray CNN comparison](https://github.com/maryamsohail32/ChestXRay-CNN-Temporal-Analysis)** | Three CNNs compared on the real RSNA Pneumonia Detection dataset (26,684 X-rays). [Live app](https://chestxray-cnn-temporal-analysis-msa.streamlit.app/) | MobileNetV2: AUC **0.838**, pneumonia recall **0.85**, accuracy 0.70. The Deep CNN scored higher accuracy (0.791) but caught only **0.39** of pneumonia cases | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Clinical usefulness |
 | **[FlyRank content opportunity scoring](https://maryamsohail32.github.io/flyrank-ml-internship/)** | Internship capstone: end-to-end ML pipeline for ranking content refresh opportunities, deployed as a research write-up ([repo](https://github.com/maryamsohail32/flyrank-ml-internship)) | After a self-audit fixed a label artifact, Logistic Regression Precision@50 = **0.68** led Random Forest (**0.62**, corrected down from an inflated 0.76). Both models **underperformed the base rate** on the May holdout | ![Directional](https://img.shields.io/badge/DIRECTIONAL-E8A33D?style=flat-square) | Production-ready ranking, stability over time |
 | **[KarachiWatts](https://github.com/maryamsohail32/KarachiWatts)** | Random Forest load-shedding predictor across 15 Karachi neighborhoods, with a bilingual Groq-powered chatbot on Streamlit. [Live app](https://karachiwatts-msa.streamlit.app) | R² **0.991**, MAE **0.26 h** on 16,440 records | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) on **synthetic data** | Real-world forecast accuracy |
-| **[Shikayat Saathi](https://github.com/maryamsohail32/shikayat-saathi)** | LangGraph multi-agent complaint system: Urdu voice or text in, English/Urdu complaint letters and tickets out. Ashri Tech final project | 60/60 tests | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Official filing or government integration |
+| **[Shikayat Saathi](https://github.com/maryamsohail32/shikayat-saathi)** | LangGraph multi-agent complaint system: Urdu voice or text in, English/Urdu complaint letters and tickets out. Ashri Tech final project. Includes Saathi Guide, a step-by-step walkthrough for first-time complainants | 60/60 tests | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Official filing or government integration |
 | **[ATLAS (ATLAS-ML)](https://github.com/maryamsohail32/atlas-ml-cca)** | NASA Space Apps 2026, Challenge #09 Karachi, Binary Knights team. My part: data pipeline, EDA, tests, repo and web app. [Live demo](https://atlas-ml-cca.netlify.app) | **Runners Up**, NASA Space Apps 2026 Karachi | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Beyond Runners Up in Challenge #09 Karachi |
 | **[Pakistan AQI Predictor](https://github.com/maryamsohail32/pakistan-aqi-predictor)** | ANN course paper, unpublished, 4 authors. Labelled course paper, unpublished | My ANN model: MAE **30.3**, R² **0.79** | ![Observed](https://img.shields.io/badge/OBSERVED-1B3A5C?style=flat-square) | Published or peer-reviewed work |
 
@@ -90,7 +90,7 @@ Finding your own mistakes is the skill. Publishing them is the habit.
 ## 🧑‍💼 Roles
 
 - **FlyRank AI** — ML Intern, Jun to Sep 2026, plus the General AI Fluency track
-- **AICP-DUET** — Human Resource Coordinator, 2026-27, 17-member core team
+- **AICP-DUET** — Human Resource Coordinator, November 2026 to Present, 17-member core team
 
 
 ---
