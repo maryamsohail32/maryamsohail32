@@ -124,7 +124,7 @@ Only things I have actually shipped with.
 
 ## 🏅 Recognition
 
-- **Top scorer**, Skkillo × Sync Backend & AI Engineering Intern Challenge — interview stage, PKR 10,000 prize
+- **Top scorer 100/100**, Skkillo × Sync Backend and AI Engineering Challenge
 - **NASA Space Apps 2026 Runners Up**, Karachi (ATLAS, Binary Knights, Challenge #09)
 - **DUET position holder**, 1st and 2nd year, merit scholarship
 - **FlyRank Bosnia Challenge** cleared (11 assignments plus capstone)
