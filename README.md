@@ -27,7 +27,7 @@ AI/ML engineering student at Dawood University, Karachi. I ship Urdu-first AI to
 
 ## 01 Selected work, strongest first
 
-Three projects I built, with the evidence for each.
+Three solo projects I built, plus one internship evaluation audit, with the evidence for each.
 
 <p align="center">
   <img src="assets/panel-work.svg" alt="Featured work: Shikayat Saathi with Saathi Guide observed 60/60 not legal advice, Stockroom MCP observed Steps 00 to 21 not live payments, Al-Bayan observed live app not generative tafseer" width="100%">
@@ -76,7 +76,16 @@ Three projects I built, with the evidence for each.
 **OBSERVED:** live app, citations shown with results.
 **NOT CLAIMED:** retrieval only, not generative tafseer.
 
-[Live demo](https://maryam-al-bayan.pages.dev/)
+[Live demo](https://maryam-al-bayan.pages.dev/) · [GitHub](https://github.com/maryamsohail32/AlBayan)
+
+### FlyRank Evaluation Audit
+
+**Internship work, not a solo product.** During my FlyRank ML internship I audited my own content-opportunity scoring pipeline on 187,778 labelled pages and found a label artifact inflating the result.
+
+**OBSERVED:** claimed Random Forest Precision@50 **0.76**, corrected Logistic Regression **0.68**, corrected Random Forest **0.62**, base rate **0.628**. On the unseen May 2026 holdout, LR **0.40** and RF **0.34**, both below the base rate.
+**NOT CLAIMED:** not deployed, and the corrected split does not prove the model generalises.
+
+[GitHub: flyrank-ml-internship](https://github.com/maryamsohail32/flyrank-ml-internship)
 
 **Also built:** HireBrief (rule-based hiring plan builder), ATLAS (NASA Space Apps, team), Pakistan AQI Predictor (unpublished team course paper), KarachiWatts (synthetic data, labelled), Drift Watch, SkyGuard PK.
 
@@ -96,16 +105,20 @@ A corrected split still does not guarantee a model generalises, so I report the 
 
 ## 03 Journey
 
-- **FlyRank AI, ML Intern, 1 Jul 2026 to 7 Sep 2026.** Client-level evaluation audit on 187,778 labelled pages, label artifact caught and corrected, holdout reported honestly.
-- **Ashri Tech, AI Trainee, Python for AI, Sep 2026 to Dec 2026.** Shikayat Saathi with Saathi Guide as the final project.
+- **FlyRank AI, ML Intern, 1 Jul 2026 to 7 Sep 2026.** Client-level evaluation audit on 187,778 labelled pages, label artifact caught and corrected, holdout reported honestly. [Evidence: flyrank-ml-internship](https://github.com/maryamsohail32/flyrank-ml-internship)
+- **Ashri Tech, AI Trainee, Python for AI, Sep 2026 to Dec 2026.** Shikayat Saathi with Saathi Guide as the final project. [Live demo](https://shikayat-saathi-msa.streamlit.app/) · [GitHub](https://github.com/maryamsohail32/shikayat-saathi)
 - **AICP-DUET, HR Coordinator, since Nov 2026.** Coordinate the core team.
 
 ---
 
 ## 04 Publications and research
 
-- **Accuracy is not Enough**, SSRN preprint, sole author, not peer-reviewed. Chest X-ray CNN comparison on RSNA data: the higher-accuracy model caught far fewer pneumonia cases. [SSRN 7453339](https://papers.ssrn.com/abstract=7453339)
-- **RaahIQ**, Karachi commute dataset. Feedback and verification contributor, not co-author. [Zenodo DOI 10.5281/zenodo.23638165](https://doi.org/10.5281/zenodo.23638165)
+- **Accuracy is not Enough**, SSRN preprint, sole author, not peer-reviewed. Chest X-ray CNN comparison on RSNA data: the higher-accuracy model caught far fewer pneumonia cases.
+
+  [![Read on SSRN](https://img.shields.io/badge/Read_on_SSRN-0B2340?style=for-the-badge&logoColor=2DD4BF)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7453339)
+- **RaahIQ**, Karachi commute dataset. Feedback and verification contributor, not co-author.
+
+  [![View on Zenodo](https://img.shields.io/badge/View_on_Zenodo-0B2340?style=for-the-badge&logo=zenodo&logoColor=C4B5FD)](https://doi.org/10.5281/zenodo.23638165)
 - **Pakistan AQI Predictor**, unpublished team course paper, 4 authors.
 
 ---
@@ -126,7 +139,7 @@ A corrected split still does not guarantee a model generalises, so I report the 
 
 Open to ML internships and research collaborations.
 
-[Portfolio](https://maryamsohailahmed.vercel.app/) · [Download CV](https://maryamsohailahmed.vercel.app/Maryam-Sohail-Ahmed-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/maryam-sohail-ahmed-685524341) · [Agensi](https://www.agensi.io/creators/maryam-sohail-ahmed) · [Fiverr](https://www.fiverr.com/maryamsohail32) · [Email](mailto:maryam786sohail@gmail.com)
+[Portfolio](https://maryamsohailahmed.vercel.app/) · [Download CV](https://maryamsohailahmed.vercel.app/Maryam-Sohail-Ahmed-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/maryam-sohail-ahmed-685524341) · [Agensi](https://www.agensi.io/creators/maryam-sohail-ahmed) · [Fiverr](https://www.fiverr.com/maryamsohail32) · [maryam786sohail@gmail.com](mailto:maryam786sohail@gmail.com)
 
 *Number wohi, jo saboot ke saath khara ho. The number that stands with its evidence.*
 
