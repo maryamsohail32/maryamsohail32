@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3800&pause=1400&color=2DD4BF&center=true&vCenter=true&width=680&height=40&lines=BS+Artificial+Intelligence+student;ML+systems+that+tell+the+truth;Urdu-first+AI+tools;Honest+ML+evaluation;Open+to+ML+internships+and+research" alt="Typing intro">
-</p>
-
-<p align="center">
   <a href="https://maryamsohailahmed.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B2340?style=for-the-badge&logo=vercel&logoColor=2DD4BF" alt="Portfolio"></a>
   <a href="https://maryamsohailahmed.vercel.app/Maryam-Sohail-Ahmed-CV.pdf"><img src="https://img.shields.io/badge/Download_CV-0B2340?style=for-the-badge&logoColor=2DD4BF" alt="Download CV"></a>
   <a href="https://www.linkedin.com/in/maryam-sohail-ahmed-685524341"><img src="https://img.shields.io/badge/LinkedIn-0B2340?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"></a>
@@ -26,13 +22,6 @@ AI/ML engineering student at Dawood University, Karachi. I ship Urdu-first AI to
 <p align="center">
   <img src="assets/panel-proof.svg" alt="Proof: 60/60 Shikayat Saathi tests user-tested with 12 people, NASA Space Apps Runners Up Karachi with team credit, SSRN preprint not peer-reviewed, Skkillo top scorer 100/100" width="100%">
 </p>
-
-| Proof | Detail |
-|---|---|
-| **60/60 tests** | Shikayat Saathi with Saathi Guide, user-tested with 12 people |
-| **NASA Space Apps Runners Up** | Karachi, Challenge #09, Binary Knights team |
-| **SSRN preprint** | Accuracy is not Enough, not peer-reviewed |
-| **Skkillo Top scorer 100/100** | Sync Backend and AI Engineering Challenge |
 
 ---
 
@@ -62,7 +51,7 @@ Three projects I built, with the evidence for each.
 ### Stockroom Inventory MCP Server
 
 <p align="center">
-  <img src="assets/stockroom.png" alt="Stockroom Inventory MCP Server screenshot" width="720">
+  <img src="assets/stockroom-crop.png" alt="Stockroom Inventory MCP Server low stock table" width="640">
 </p>
 
 **Problem:** small shops track stock by memory and reorder too late.
@@ -102,15 +91,6 @@ Three projects I built, with the evidence for each.
 At FlyRank I caught a label artifact in my own pipeline. Random Forest Precision@50 was corrected from an inflated **0.76** to **0.62**. Logistic Regression led after the fix at **0.68**, against a base rate of **0.628**. On the unseen May 2026 holdout both models fell below the base rate, LR **0.40** and RF **0.34**, and I reported that too.
 
 A corrected split still does not guarantee a model generalises, so I report the holdout honestly instead of stopping at the nicer number.
-
-| Stage | Model | Precision@50 |
-|---|---|---|
-| Claimed | Random Forest | 0.76 |
-| Corrected | Logistic Regression | 0.68 |
-| Corrected | Random Forest | 0.62 |
-| Base rate | | 0.628 |
-| Unseen holdout | Logistic Regression | 0.40 |
-| Unseen holdout | Random Forest | 0.34 |
 
 ---
 
