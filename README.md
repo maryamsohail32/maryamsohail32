@@ -108,6 +108,7 @@ A corrected split still does not guarantee a model generalises, so I report the 
 - **FlyRank AI, ML Intern, 1 Jul 2026 to 7 Sep 2026.** Client-level evaluation audit on 187,778 labelled pages, label artifact caught and corrected, holdout reported honestly. [Evidence: flyrank-ml-internship](https://github.com/maryamsohail32/flyrank-ml-internship)
 - **Ashri Tech, AI Trainee, Python for AI, Sep 2026 to Dec 2026.** Shikayat Saathi with Saathi Guide as the final project. [Live demo](https://shikayat-saathi-msa.streamlit.app/) · [GitHub](https://github.com/maryamsohail32/shikayat-saathi)
 - **AICP-DUET, HR Coordinator, since Nov 2026.** Coordinate the core team.
+- **QARC Mentorship Program.** Selected, joining January 2027.
 
 ---
 
