@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Mistakes I caught, FlyRank numbers">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07182b"/><stop offset="1" stop-color="#0b2340"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="230" rx="18" fill="url(#bg)" stroke="#1d3a5f"/>
+  <text x="40" y="48" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#eef4ff">Mistakes I caught</text>
+  <text x="40" y="76" font-family="Georgia, serif" font-size="15" fill="#b9c9de">FlyRank label artifact, Precision@50. I reported the correction instead of hiding it.</text>
+  <g font-family="Georgia, serif">
+    <text x="40" y="118" font-size="15" fill="#b9c9de">Claimed RF</text>
+    <rect x="200" y="100" width="456" height="20" rx="10" fill="#c4b5fd" opacity="0.55"/>
+    <text x="670" y="117" font-size="17" font-weight="bold" fill="#c4b5fd">0.76</text>
+    <text x="40" y="152" font-size="15" fill="#b9c9de">Corrected LR</text>
+    <rect x="200" y="134" width="408" height="20" rx="10" fill="#2dd4bf"/>
+    <text x="622" y="151" font-size="17" font-weight="bold" fill="#2dd4bf">0.68</text>
+    <text x="40" y="186" font-size="15" fill="#b9c9de">Corrected RF</text>
+    <rect x="200" y="168" width="372" height="20" rx="10" fill="#2dd4bf" opacity="0.65"/>
+    <text x="586" y="185" font-size="17" font-weight="bold" fill="#2dd4bf">0.62</text>
+    <line x1="577" y1="94" x2="577" y2="196" stroke="#eef4ff" stroke-dasharray="5 5"/>
+    <text x="577" y="216" font-size="13" fill="#eef4ff" text-anchor="middle">base rate 0.628</text>
+    <text x="960" y="216" font-size="13" fill="#8fa6bf" text-anchor="end">unseen holdout: LR 0.40, RF 0.34, both below base rate</text>
+  </g>
+</svg>

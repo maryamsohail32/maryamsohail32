@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="Tools I have shipped with: Python, LangGraph, MCP, Streamlit, React, Cloudflare">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07182b"/><stop offset="1" stop-color="#0b2340"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d2a4a"/><stop offset="1" stop-color="#0a2138"/>
+    </linearGradient>
+    <style>
+      .pulse{animation:pulse 3.6s ease-in-out infinite}
+      .p2{animation-delay:.6s}.p3{animation-delay:1.2s}.p4{animation-delay:1.8s}.p5{animation-delay:2.4s}.p6{animation-delay:3s}
+      @keyframes pulse{0%,100%{stroke-opacity:.4}50%{stroke-opacity:1}}
+      .dot{animation:dot 3.6s ease-in-out infinite}
+      @keyframes dot{0%,100%{opacity:.3}50%{opacity:1}}
+      @media (prefers-reduced-motion: reduce){.pulse,.dot{animation:none}}
+    </style>
+  </defs>
+  <rect width="1000" height="380" rx="18" fill="url(#bg)" stroke="#1d3a5f"/>
+  <text x="40" y="48" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#eef4ff">Tools I have shipped with</text>
+  <text x="960" y="48" font-family="Georgia, serif" font-size="14" fill="#8fa6bf" text-anchor="end">grouped, not a badge wall</text>
+  <line x1="40" y1="64" x2="960" y2="64" stroke="#1d3a5f"/>
+
+  <text x="40" y="102" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#2dd4bf">AGENTS AND ML</text>
+  <g font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#eef4ff" text-anchor="middle">
+    <rect class="pulse" x="40" y="122" width="293" height="76" rx="38" fill="url(#pill)" stroke="#2dd4bf" stroke-width="1.6"/>
+    <circle class="dot" cx="78" cy="160" r="5" fill="#2dd4bf"/>
+    <text x="196" y="170">Python</text>
+    <rect class="pulse p2" x="353" y="122" width="293" height="76" rx="38" fill="url(#pill)" stroke="#c4b5fd" stroke-width="1.6"/>
+    <circle class="dot p2" cx="391" cy="160" r="5" fill="#c4b5fd"/>
+    <text x="509" y="170">LangGraph</text>
+    <rect class="pulse p3" x="666" y="122" width="293" height="76" rx="38" fill="url(#pill)" stroke="#2dd4bf" stroke-width="1.6"/>
+    <circle class="dot p3" cx="704" cy="160" r="5" fill="#2dd4bf"/>
+    <text x="822" y="170">MCP</text>
+  </g>
+
+  <text x="40" y="252" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#c4b5fd">BUILD AND DEPLOY</text>
+  <g font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#eef4ff" text-anchor="middle">
+    <rect class="pulse p4" x="40" y="268" width="293" height="76" rx="38" fill="url(#pill)" stroke="#c4b5fd" stroke-width="1.6"/>
+    <circle class="dot p4" cx="78" cy="306" r="5" fill="#c4b5fd"/>
+    <text x="196" y="316">Streamlit</text>
+    <rect class="pulse p5" x="353" y="268" width="293" height="76" rx="38" fill="url(#pill)" stroke="#2dd4bf" stroke-width="1.6"/>
+    <circle class="dot p5" cx="391" cy="306" r="5" fill="#2dd4bf"/>
+    <text x="509" y="316">React</text>
+    <rect class="pulse p6" x="666" y="268" width="293" height="76" rx="38" fill="url(#pill)" stroke="#c4b5fd" stroke-width="1.6"/>
+    <circle class="dot p6" cx="704" cy="306" r="5" fill="#c4b5fd"/>
+    <text x="822" y="316">Cloudflare</text>
+  </g>
+</svg>
