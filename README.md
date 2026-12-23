@@ -51,7 +51,7 @@ Three projects I built, with the evidence for each.
 ### Stockroom Inventory MCP Server
 
 <p align="center">
-  <img src="assets/stockroom-crop.png" alt="Stockroom Inventory MCP Server low stock table" width="640">
+  <img src="assets/stockroom-crop.png" alt="Stockroom Inventory MCP Server low stock table" width="520">
 </p>
 
 **Problem:** small shops track stock by memory and reorder too late.
@@ -111,10 +111,6 @@ A corrected split still does not guarantee a model generalises, so I report the 
 ---
 
 ## 05 Tools I have shipped with
-
-<p align="center">
-  <img src="assets/panel-tools.svg" alt="Tools I have shipped with: Python, LangGraph, MCP, Streamlit, React, Cloudflare" width="100%">
-</p>
 
 **Languages:** Python, SQL, TypeScript, C++
 
